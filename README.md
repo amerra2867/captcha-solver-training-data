@@ -13,4 +13,4 @@ points we clicked, and whether the answer actually cleared the challenge.
 ## License
 MIT. Use it to train captcha solvers. No payment asked, ever.
 
-Samples so far: 69
+Samples so far: 75
